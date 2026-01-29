@@ -1,0 +1,1 @@
+In this course, I hope to build a strong foundation in Git, GitHub, and version control so I can confidently manage real-world projects. My goal is to become comfortable collaborating, tracking changes, and building a professional portfolio as I grow into an expert.
